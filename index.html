@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Growth Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Career Growth Planner</h1>
+        <p>Plan Your Future, Build Your Career!</p>
+    </header>
+
+    <main class="container">
+        <h2>Discover Your Career Path</h2>
+
+        <label for="name">Enter Your Name</label>
+        <input type="text" id="name" placeholder="Your name">
+
+        <label for="career">Select Your Career Goal</label>
+        <select id="career">
+            <option value="">Choose your career</option>
+            <option value="Software Developer">Software Developer</option>
+            <option value="Web Developer">Web Developer</option>
+            <option value="Data Scientist">Data Scientist</option>
+            <option value="Cybersecurity Analyst">Cybersecurity Analyst</option>
+            <option value="AI Engineer">AI Engineer</option>
+        </select>
+
+        <button onclick="showPlan()">Generate Career Plan</button>
+        <div id="result" aria-live="polite"></div>
+    </main>
+
+    <footer>
+        <p>© 2026 Career Growth Planner | Build Your Future</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
